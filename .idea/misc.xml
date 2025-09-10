@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ProjectRootManager" version="2" languageLevel="JDK_24" default="true" project-jdk-name="24" project-jdk-type="JavaSDK">
+<<<<<<< HEAD
     <output url="file://$PROJECT_DIR$/out" />
+=======
+    <output url="file://$USER_HOME$/OneDrive/Desktop/5S/topicos de programacion" />
+>>>>>>> 5520818d3f6804f7656bd5277ffc71e34b77fc55
   </component>
 </project>

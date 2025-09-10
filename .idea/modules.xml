@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/INICIARSESION.iml" filepath="$PROJECT_DIR$/INICIARSESION.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/VENTANA CON LAYOUTS.iml" filepath="$PROJECT_DIR$/VENTANA CON LAYOUTS.iml" />
+>>>>>>> 5520818d3f6804f7656bd5277ffc71e34b77fc55
     </modules>
   </component>
 </project>
